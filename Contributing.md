@@ -8,7 +8,7 @@ There are some implementations which help to extend this workflow.
 
 ## General installation
 
-[gitflow-avh](https://aur.archlinux.org/packages/gitflow-avh/) presents an extension of the git-flow workflow to your local installation, altough it is not the original implementation, which can be found at [gitflow](https://github.com/nvie/gitflow). This version is outdated and should not be used.
+[gitflow-avh](https://aur.archlinux.org/packages/gitflow-avh/) presents an extension of the git-flow workflow to your local installation, although it is not the original implementation, which can be found at [gitflow](https://github.com/nvie/gitflow). This version is outdated and should not be used.
 
 ## Arch Linux or derivatives
 
