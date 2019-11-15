@@ -1,1 +1,0 @@
-If you want to contribute to this project please follow the branching guidelines introduced by [Vincent Driessen](https://nvie.com/posts/a-successful-git-branching-model/).
