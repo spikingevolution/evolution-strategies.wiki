@@ -1,1 +1,1 @@
-Welcome to the evolution-strategies wiki!
+Welcome to the wiki of evolution-strategies!
