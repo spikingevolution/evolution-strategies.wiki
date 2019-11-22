@@ -21,4 +21,5 @@ dann "~/.gitattributes_global" anlegen mit folgendem Inhalt:
 
 `*.ipynb filter=nbstrip_full`
 
-Und dann werden alle notebooks nur noch "sauber" angecheckt. Warnung: Metadaten werden auch gelöscht. Per Default sind die irrelevant, aber wenn ihr die doch brauchen solltet, dann muss die Zeile mit `.cells[].metadata = {}` entfernt werden. Und wenn das script nicht global gelten soll, dann kann man die `gitattributes_global` einfach weglassen und für jedes projekt ein eigene `.gitattributes`  anlegen
+Und dann werden alle notebooks nur noch "sauber" angecheckt. 
+Warnung: Metadaten werden auch gelöscht. Per Default sind die irrelevant, aber wenn ihr die doch brauchen solltet, dann muss die Zeile mit `.cells[].metadata = {}` entfernt werden. Und wenn das script nicht global gelten soll, dann kann man die `gitattributes_global` einfach weglassen und für jedes projekt ein eigene `.gitattributes`  anlegen
