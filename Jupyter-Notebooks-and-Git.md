@@ -5,17 +5,17 @@ Es gibt eine einfache Lösung (Quelle: http://timstaley.co.uk/posts/making-git-a
 * `sudo apt install jq`
 *  folgendes zu "~/.gitconfig" hinzufügen:
 
-`[core]`
-`attributesfile = ~/.gitattributes_global`
-`[filter "nbstrip_full"]`
-`clean = "jq --indent 1 \`
+`[core]
+attributesfile = ~/.gitattributes_global
+[filter "nbstrip_full"]
+clean = "jq --indent 1 \
         '(.cells[] | select(has(\"outputs\")) | .outputs) = []  \
         | (.cells[] | select(has(\"execution_count\")) | .execution_count) = null  \
         | .metadata = {\"language_info\": {\"name\": \"python\", \"pygments_lexer\": \"ipython3\"}} \
         | .cells[].metadata = {} \
         '"
-`smudge = cat`
-`required = true`
+smudge = cat
+required = true`
 
 dann "~/.gitattributes_global" anlegen mit folgendem Inhalt:
 
