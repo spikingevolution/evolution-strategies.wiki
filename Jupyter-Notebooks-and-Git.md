@@ -2,9 +2,10 @@ Wir haben vorgestern darüber unterhalten, dass jupyter notebooks nicht so gut m
 
 Es gibt eine einfache Lösung (Quelle: http://timstaley.co.uk/posts/making-git-and-jupyter-notebooks-play-nice/):
 
-`sudo apt install jq
-folgendes zu "~/.gitconfig" hinzufügen:
-[core]
+* `sudo apt install jq`
+*  folgendes zu "~/.gitconfig" hinzufügen:
+
+`[core]
 attributesfile = ~/.gitattributes_global
 [filter "nbstrip_full"]
 clean = "jq --indent 1 \
